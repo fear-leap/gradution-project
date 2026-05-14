@@ -1,0 +1,2 @@
+# API 请求模块目录
+# 包含：auth.ts, asset.ts, workflow.ts, inventory.ts, dashboard.ts, alert.ts, user.ts, upload.ts
